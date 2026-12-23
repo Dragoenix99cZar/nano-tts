@@ -75,17 +75,17 @@ text_sample = (
 ```
 ---
 ### Voice Samples
-|        Sample         |   voice_id   |                           Audio sample                        |
-| :-------------------: | :----------: | :-----------------------------------------------------------: |
-| **UK_Female_Default** | `af_heart`   | <audio controls src="matrix_US_Female_Default.wav"></audio>   |
-| **US_Female_Alloy**   | `af_alloy`   | <audio controls src="matrix_US_Female_Alloy.wav">  </audio>   |
-| **UK_Female_Bella**   | `af_bella`   | <audio controls src="matrix_US_Female_Bella.wav">  </audio>   |
-| **UK_Female_Emma**    | `bf_emma"`   | <audio controls src="matrix_UK_Female_Emma.wav">   </audio>   |
-| **US_Female_Heart**   | `af_heart`   | <audio controls src="matrix_US_Female_Heart.wav">  </audio>   |
-| **UK_Male_George**    | `bm_george`  | <audio controls src="matrix_UK_Male_George.wav">   </audio>   |
-| **US_Male_Adam**      | `am_adam"`   | <audio controls src="matrix_US_Male_Adam.wav">     </audio>   |
-| **US_Male_Fenrir**    | `am_fenrir`  | <audio controls src="matrix_US_Male_Fenrir.wav">   </audio>   |
-| **US_Male_Michael**   | `am_michael` | <audio controls src="matrix_US_Male_Michael.wav">  </audio>   |
+|        Sample         |   voice_id   |                                         Audio sample                                            |
+| :-------------------: | :----------: | :---------------------------------------------------------------------------------------------: |
+| **UK_Female_Default** | `af_heart`   | [![Listen to Demo](https://shields.io▶_Listen_to_Audio-blue)](./matrix_US_Female_Default.wav)   |
+| **US_Female_Alloy**   | `af_alloy`   | [![Listen to Demo](https://shields.io▶_Listen_to_Audio-blue)](matrix_US_Female_Alloy.wav)       |
+| **UK_Female_Bella**   | `af_bella`   | [![Listen to Demo](https://shields.io▶_Listen_to_Audio-blue)](matrix_US_Female_Bella.wav)       |
+| **UK_Female_Emma**    | `bf_emma"`   | [![Listen to Demo](https://shields.io▶_Listen_to_Audio-blue)](matrix_UK_Female_Emma.wav)        |
+| **US_Female_Heart**   | `af_heart`   | [![Listen to Demo](https://shields.io▶_Listen_to_Audio-blue)](matrix_US_Female_Heart.wav)       |
+| **UK_Male_George**    | `bm_george`  | [![Listen to Demo](https://shields.io▶_Listen_to_Audio-blue)](matrix_UK_Male_George.wav)        |
+| **US_Male_Adam**      | `am_adam"`   | [![Listen to Demo](https://shields.io▶_Listen_to_Audio-blue)](matrix_US_Male_Adam.wav)          |
+| **US_Male_Fenrir**    | `am_fenrir`  | [![Listen to Demo](https://shields.io▶_Listen_to_Audio-blue)](matrix_US_Male_Fenrir.wav)        |
+| **US_Male_Michael**   | `am_michael` | [![Listen to Demo](https://shields.io▶_Listen_to_Audio-blue)](matrix_US_Male_Michael.wav)       |
 
 
 ---
